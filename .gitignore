@@ -1,0 +1,26 @@
+# Credentials and secrets - never commit
+kaggle.json
+.kaggle/
+.env
+*.pem
+*.key
+
+# Downloaded and uploaded datasets
+data/*
+!data/.gitkeep
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Streamlit local settings
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+
+# OS artifacts
+.DS_Store
+Thumbs.db

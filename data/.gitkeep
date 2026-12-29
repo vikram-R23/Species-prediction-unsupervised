@@ -1,0 +1,2 @@
+# Placeholder so the data/ directory exists in version control.
+# Downloaded Kaggle datasets and uploaded CSVs are ignored by .gitignore.

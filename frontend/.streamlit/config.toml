@@ -1,0 +1,55 @@
+# Professional conservation-monitoring theme (supports light/dark toggle)
+[theme]
+font = "sans-serif"
+baseRadius = "8px"
+buttonRadius = "8px"
+showSidebarBorder = true
+paddingTop = "1rem"
+paddingBottom = "2rem"
+metricValueFontSize = "1.75rem"
+metricValueFontWeight = 700
+linkUnderline = false
+
+[theme.light]
+primaryColor = "#0F766E"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+borderColor = "#CBD5E1"
+linkColor = "#0F766E"
+dataframeHeaderBackgroundColor = "#0F172A"
+dataframeHeaderTextColor = "#F8FAFC"
+dataframeBorderColor = "#CBD5E1"
+chartCategoricalColors = ["#0F766E", "#0284C7", "#D97706", "#7C3AED", "#DC2626", "#475569", "#059669"]
+
+[theme.light.sidebar]
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#F8FAFC"
+borderColor = "#334155"
+primaryColor = "#14B8A6"
+linkColor = "#5EEAD4"
+codeBackgroundColor = "#1E293B"
+codeTextColor = "#E2E8F0"
+
+[theme.dark]
+primaryColor = "#14B8A6"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#111827"
+textColor = "#F1F5F9"
+borderColor = "#334155"
+linkColor = "#5EEAD4"
+dataframeHeaderBackgroundColor = "#1E293B"
+dataframeHeaderTextColor = "#F8FAFC"
+dataframeBorderColor = "#334155"
+chartCategoricalColors = ["#14B8A6", "#38BDF8", "#F59E0B", "#A78BFA", "#F87171", "#94A3B8", "#34D399"]
+
+[theme.dark.sidebar]
+backgroundColor = "#090D16"
+secondaryBackgroundColor = "#111827"
+textColor = "#F8FAFC"
+borderColor = "#1E293B"
+primaryColor = "#14B8A6"
+linkColor = "#5EEAD4"
+codeBackgroundColor = "#1E293B"
+codeTextColor = "#E2E8F0"
